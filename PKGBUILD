@@ -68,8 +68,8 @@ optdepends=('opencv-samples: samples'
             'hdf5: for the HDF5 module'
             'opencl-icd-loader: For coding with OpenCL'
             'java-runtime: Java interface')
-source=(git+https://github.com/opencv/opencv#tag=$pkgver
-        git+https://github.com/opencv/opencv_contrib#tag=$pkgver
+source=(git+https://gitea.classfun.cn:4443/mirrors/opencv#tag=$pkgver
+        git+https://gitea.classfun.cn:4443/mirrors/opencv_contrib#tag=$pkgver
         vtk9.patch
         fix-cuda-flags.patch
         fix-cudacodec-dependencies.patch)
